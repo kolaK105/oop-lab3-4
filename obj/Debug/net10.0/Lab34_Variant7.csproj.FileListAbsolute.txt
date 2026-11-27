@@ -1,0 +1,14 @@
+D:\Project\Lab4c#\Lab34_Variant7\obj\Debug\net10.0\Lab34_Variant7.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\Lab4c#\Lab34_Variant7\obj\Debug\net10.0\Lab34_Variant7.AssemblyInfoInputs.cache
+D:\Project\Lab4c#\Lab34_Variant7\obj\Debug\net10.0\Lab34_Variant7.AssemblyInfo.cs
+D:\Project\Lab4c#\Lab34_Variant7\obj\Debug\net10.0\Lab34_Variant7.csproj.CoreCompileInputs.cache
+D:\Project\Lab4c#\Lab34_Variant7\bin\Debug\net10.0\Lab34_Variant7.exe
+D:\Project\Lab4c#\Lab34_Variant7\bin\Debug\net10.0\Lab34_Variant7.deps.json
+D:\Project\Lab4c#\Lab34_Variant7\bin\Debug\net10.0\Lab34_Variant7.runtimeconfig.json
+D:\Project\Lab4c#\Lab34_Variant7\bin\Debug\net10.0\Lab34_Variant7.dll
+D:\Project\Lab4c#\Lab34_Variant7\bin\Debug\net10.0\Lab34_Variant7.pdb
+D:\Project\Lab4c#\Lab34_Variant7\obj\Debug\net10.0\Lab34_Variant7.dll
+D:\Project\Lab4c#\Lab34_Variant7\obj\Debug\net10.0\refint\Lab34_Variant7.dll
+D:\Project\Lab4c#\Lab34_Variant7\obj\Debug\net10.0\Lab34_Variant7.pdb
+D:\Project\Lab4c#\Lab34_Variant7\obj\Debug\net10.0\Lab34_Variant7.genruntimeconfig.cache
+D:\Project\Lab4c#\Lab34_Variant7\obj\Debug\net10.0\ref\Lab34_Variant7.dll
